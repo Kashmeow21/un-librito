@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Un librito</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sakura-canvas"></canvas>
+
+  <main class="librito">
+    <div class="lomo"></div>
+    <div class="marcapaginas" aria-hidden="true"></div>
+
+    <div class="hoja-interior">
+      <header class="encabezado-hoja">
+        <span class="titulo-librito">Un librito</span>
+        <span class="fecha" id="fecha-actual"></span>
+      </header>
+
+      <h1 class="saludo">Holiiiii,</h1>
+
+      <div class="contenido" id="caja-notas">
+        <p class="linea visible">No sabía muy bien cómo decirlo en un mensaje normal AJDJASD, por ello hice esto un pequeño rincon? </p>
+      </div>
+
+      <div class="sello-final" id="sello-final">
+        <span class="flor-sello">✿</span>
+        <span>Hecho con calma para ti</span>
+      </div>
+
+      <footer class="controles">
+        <div class="grupo-botones">
+          <button type="button" id="btn-siguiente">Seguir leyendo</button>
+          <button type="button" id="btn-reiniciar" class="btn-secundario oculto">Volver al inicio</button>
+        </div>
+        <span class="contador" id="contador">1 / 4</span>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
